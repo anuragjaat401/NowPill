@@ -2,8 +2,8 @@ package com.nowpill
 
 import android.app.Activity
 import android.content.Intent
+import android.media.MediaMetadata
 import android.media.session.MediaController
-import android.media.session.MediaMetadata
 import android.media.session.PlaybackState
 import android.os.Bundle
 import android.os.Handler
